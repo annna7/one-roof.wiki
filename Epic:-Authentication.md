@@ -1,4 +1,3 @@
-# Epic: Authentication
 This epic focuses on setting up a secure and efficient authentication system for the platform using Auth0, allowing users and landlords to create accounts and log in.
 
 ### Tasks:
