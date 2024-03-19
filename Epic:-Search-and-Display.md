@@ -7,5 +7,5 @@ This epic is dedicated to developing comprehensive search and filtering capabili
 5. Create functionality for users to select specific areas on the map by zooming in.
 6. Implement sorting and filtering capabilities for property listings.
 7. Enable reviews to be visible on the map view.
-8. Implement an algorithm that computes a score for an area, given some parameters (using external data, data from reviews and data from listings).
-9. Implement heat maps.
+8. Implement an algorithm that computes a score for a given geographical area, given some parameters (using external data, data from reviews and data from listings).
+9. Implement heat maps based on area scores.
