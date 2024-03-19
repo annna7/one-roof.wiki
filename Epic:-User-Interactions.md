@@ -1,4 +1,4 @@
-###Tasks:
+### Tasks:
 1. Integrate Socket.io to build the chat functionality in the backend
 2. Implement a user-friendly chat interface on the frontend
 3. Enable direct communication between users and landlords
