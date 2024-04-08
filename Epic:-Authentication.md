@@ -5,3 +5,5 @@ This epic focuses on setting up a secure and efficient authentication system for
 2. Integrate Auth0
 3. Implement Register form and store users in the database upon account creation
 4. Implement Login form and logic
+5. Create Profile page
+6. Allow users to modify their details
