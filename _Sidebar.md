@@ -1,6 +1,5 @@
 - [Backlog](Backlog)
   - [Epic: Authentication](https://github.com/annna7/mds-project/wiki/Epic:-Authentication)
-  - [Epic: Content Integrity](https://github.com/annna7/mds-project/wiki/Epic:-Content-Integrity)
   - [Epic: External Integration](https://github.com/annna7/mds-project/wiki/Epic:-External-Integration)
   - [Epic: Favorites and Alerts](https://github.com/annna7/mds-project/wiki/Epic:-Favorites-and-Alerts)
   - [Epic: Property Listing](https://github.com/annna7/mds-project/wiki/Epic:-Property-Listing)
